@@ -5,7 +5,7 @@ classifies synthetic recruitment feedback as positive or negative.
 
 ## Run in Google Colab
 
-1. Open `demo.ipynb` in Colab.
+1. Open `demonlp.ipynb` in Colab.
 2. Put `synthetic_cvs.csv`, `job_descriptions.csv`, and
    `skill_pairs_labelled.csv` in `My Drive/NLP_Project`.
 3. Run the Drive setup cell. For a fresh environment, install dependencies
