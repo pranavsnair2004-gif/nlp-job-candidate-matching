@@ -25,3 +25,7 @@ scenario.
 The shortlist uses Word2Vec cosine similarity and skill coverage for
 ranking. It displays the neural network output separately. Results on
 synthetic data do not establish performance on real applicants.
+
+## AI Prompt
+
+Act as a senior NLP engineer and academic mentor. Guide me through the development of a Job–Candidate Matching Engine using the NLP techniques covered in my university module. Assist me with synthetic dataset preparation, text preprocessing, TF-IDF, Word2Vec, skill matching, document ranking, linear SVM implementation, neural networks and sentiment analysis. Help me understand the underlying mathematical concepts, debug implementation errors, interpret experimental results and improve the clarity of my report. Ensure that the project follows the assessment guidelines, maintains reproducibility and avoids prohibited pretrained transformer models and external embedding APIs.
